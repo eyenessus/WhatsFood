@@ -1,5 +1,5 @@
 
-<img src="./Logo WhatsApp Chef Gourmet.png" alt="Logo" width="200">
+<img src="./logo_whatsfood.png" alt="Logo" width="200">
 
 # WhatsFood
 
@@ -35,9 +35,9 @@ A solução também permitem que os clientes realizem chamadas pelo Whatsapp par
 | **RNF003** | **R**eliability (Confiabilidade) | Idempotência de Pedidos | Prevenção de pedidos ou cobranças duplicadas em falhas de rede. | Essencial |
 | **RNF004** | **P**erformance (Desempenho) | Baixa Latência | Resposta rápida nos webhooks do WhatsApp e baixa latência no áudio da IA. | Importante |
 | **RNF005** | **S**uportabilidade | Logs e Monitoramento | Registro estruturado de erros e eventos nas integrações externas. | Importante |
-| **RNF006** | Implementação | Linguagem de Programação | Desenvolvimento da aplicação utilizando Java. | Essencial |
-| **RNF007** | Implementação | Framework Back-end | Utilização do framework Spring Boot na construção da API. | Essencial |
-| **RNF008** | Interface Externa | APIs de Terceiros | Comunicação via REST/Webhooks com Meta, Mercado Pago, OpenAI e iFood. | Essencial |
+| **RNF006** | **+** Implementação | Linguagem de Programação | Desenvolvimento da aplicação utilizando Java. | Essencial |
+| **RNF007** | **+** Implementação | Framework Back-end | Utilização do framework Spring Boot na construção da API. | Essencial |
+| **RNF008** | **+** Interface Externa | APIs de Terceiros | Comunicação via REST/Webhooks com Meta, Mercado Pago, OpenAI e iFood. | Essencial |
 
 
 ## Recursos
